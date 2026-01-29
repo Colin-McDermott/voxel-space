@@ -1,0 +1,22 @@
+{
+  "id": "floor",
+  "name": "Floor",
+  "blocks_gas": true,
+  "is_structural": true,
+  "max_health": 75.0,
+  "mass": 30.0,
+  "damage_states": [
+    {
+      "health_percent": 50,
+      "model": "floor.vox",
+      "blocks_gas": true
+    },
+    {
+      "health_percent": 0,
+      "model": "floor_destroyed.vox",
+      "blocks_gas": false
+    }
+  ],
+  "category": "Structure",
+  "ports": []
+}

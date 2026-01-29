@@ -1,0 +1,22 @@
+{
+  "id": "glass",
+  "name": "Glass",
+  "blocks_gas": true,
+  "is_structural": false,
+  "max_health": 25.0,
+  "mass": 15.0,
+  "damage_states": [
+    {
+      "health_percent": 50,
+      "model": "glass.vox",
+      "blocks_gas": true
+    },
+    {
+      "health_percent": 0,
+      "model": "glass_destroyed.vox",
+      "blocks_gas": false
+    }
+  ],
+  "category": "Structure",
+  "ports": []
+}

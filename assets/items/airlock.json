@@ -1,0 +1,207 @@
+{
+  "name": "Standard Airlock",
+  "category": "airlock",
+  "ship_size": [
+    4,
+    4,
+    8
+  ],
+  "vox_scale": 4.0,
+  "components": [
+    {
+      "type": "door",
+      "voxels": [
+        [
+          6,
+          0,
+          2
+        ],
+        [
+          6,
+          1,
+          2
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          3,
+          2
+        ],
+        [
+          7,
+          0,
+          2
+        ],
+        [
+          7,
+          1,
+          2
+        ],
+        [
+          7,
+          2,
+          2
+        ],
+        [
+          7,
+          3,
+          2
+        ]
+      ],
+      "open_direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "open_distance": 4.0
+    },
+    {
+      "type": "door",
+      "voxels": [
+        [
+          6,
+          0,
+          5
+        ],
+        [
+          6,
+          1,
+          5
+        ],
+        [
+          6,
+          2,
+          5
+        ],
+        [
+          6,
+          3,
+          5
+        ],
+        [
+          7,
+          0,
+          5
+        ],
+        [
+          7,
+          1,
+          5
+        ],
+        [
+          7,
+          2,
+          5
+        ],
+        [
+          7,
+          3,
+          5
+        ]
+      ],
+      "open_direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "open_distance": 4.0
+    },
+    {
+      "type": "pressure_seal",
+      "face": "-z"
+    },
+    {
+      "type": "pressure_seal",
+      "face": "+z"
+    },
+    {
+      "type": "light",
+      "position": [
+        0.5,
+        0.9,
+        0.5
+      ],
+      "color": [
+        1.0,
+        0.3,
+        0.3
+      ],
+      "intensity": 2.0
+    }
+  ],
+  "connections": [
+    {
+      "position": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "type": "structural"
+    },
+    {
+      "position": [
+        0.5,
+        0.5,
+        2.0
+      ],
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "type": "structural"
+    }
+  ],
+  "interactions": [
+    {
+      "position": [
+        0.0,
+        0.5,
+        0.25
+      ],
+      "action": "cycle",
+      "prompt": "Cycle Airlock"
+    },
+    {
+      "position": [
+        0.0,
+        0.5,
+        1.75
+      ],
+      "action": "cycle",
+      "prompt": "Cycle Airlock"
+    }
+  ],
+  "states": [
+    {
+      "name": "inner_open",
+      "transition_time": 1.0
+    },
+    {
+      "name": "cycling",
+      "transition_time": 3.0
+    },
+    {
+      "name": "outer_open",
+      "transition_time": 1.0
+    },
+    {
+      "name": "sealed",
+      "transition_time": 1.0
+    }
+  ],
+  "tags": [
+    "door",
+    "airlock",
+    "pressure"
+  ]
+}

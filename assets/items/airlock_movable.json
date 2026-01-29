@@ -1,0 +1,16 @@
+{
+  "movable_groups": [
+    {
+      "id": "inner_door",
+      "voxels": { "start": 2, "end": 2 },
+      "axis": [0, 1, 0],
+      "range": [0, 6]
+    },
+    {
+      "id": "outer_door",
+      "voxels": { "start": 3, "end": 3 },
+      "axis": [0, 1, 0],
+      "range": [0, 6]
+    }
+  ]
+}

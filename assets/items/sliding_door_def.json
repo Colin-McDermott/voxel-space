@@ -1,0 +1,47 @@
+{
+  "name": "Sliding Door",
+  "category": "door",
+  "ship_size": [
+    4,
+    4,
+    1
+  ],
+  "vox_scale": 4.0,
+  "components": [
+    {
+      "type": "door",
+      "voxels": [],
+      "open_direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "open_distance": 4.0
+    }
+  ],
+  "connections": [],
+  "interactions": [
+    {
+      "position": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "action": "toggle",
+      "prompt": "Open/Close Door"
+    }
+  ],
+  "states": [
+    {
+      "name": "closed",
+      "transition_time": 0.0
+    },
+    {
+      "name": "open",
+      "transition_time": 0.5
+    }
+  ],
+  "tags": [
+    "door"
+  ]
+}

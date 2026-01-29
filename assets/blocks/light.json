@@ -1,0 +1,22 @@
+{
+  "id": "light",
+  "name": "Light",
+  "blocks_gas": false,
+  "is_structural": false,
+  "max_health": 20.0,
+  "mass": 5.0,
+  "damage_states": [
+    {
+      "health_percent": 1,
+      "model": "light.vox",
+      "blocks_gas": false
+    },
+    {
+      "health_percent": 0,
+      "model": "light_destroyed.vox",
+      "blocks_gas": false
+    }
+  ],
+  "category": "Utility",
+  "ports": []
+}

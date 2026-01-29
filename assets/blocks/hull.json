@@ -1,0 +1,32 @@
+{
+  "id": "hull",
+  "name": "Hull",
+  "blocks_gas": true,
+  "is_structural": true,
+  "max_health": 100.0,
+  "mass": 50.0,
+  "damage_states": [
+    {
+      "health_percent": 75,
+      "model": "hull.vox",
+      "blocks_gas": true
+    },
+    {
+      "health_percent": 25,
+      "model": "hull_dmg1.vox",
+      "blocks_gas": true
+    },
+    {
+      "health_percent": 1,
+      "model": "hull_dmg2.vox",
+      "blocks_gas": true
+    },
+    {
+      "health_percent": 0,
+      "model": "hull_destroyed.vox",
+      "blocks_gas": false
+    }
+  ],
+  "category": "Structure",
+  "ports": []
+}
